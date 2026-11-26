@@ -1,0 +1,277 @@
+<resources>
+
+
+    <string name="app_name">Homezy</string>
+    <string name="welcome_to">Welcome to</string>
+    <string name="homezy_home">Home</string>
+    <string name="homezy_zy">zy</string>
+    <string name="homezy_subtitle">Find a home you will love,\nwithout the hassle.</string>
+    <string name="loading">Loading...</string>
+    <string name="house_icon_description">Homezy house icon</string>
+
+    // Login String
+    <string name="login_title">Log in</string>
+    <string name="email_hint">Email address</string>
+    <string name="password_hint">Password</string>
+    <string name="show_password">Show password</string>
+    <string name="remember_me">Remember me</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="or_text">or</string>
+    <string name="continue_google">Continue with Google</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="sign_up">Sign up</string>
+    <string name="password_eye">◎</string>
+
+    // Signup String
+    <string name="full_name">Full name</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="have_account">Have an account?</string>
+
+    //Home
+    <!-- Home header -->
+    <string name="welcome_back">Welcome back,</string>
+    <string name="dream_home">Find your dream home</string>
+    <string name="profile">Profile</string>
+
+    <!-- Search and filter -->
+    <string name="search_property_hint">Search properties, locations...</string>
+    <string name="filter">Filter</string>
+
+    <!-- Property actions -->
+    <string name="buy">Buy</string>
+    <string name="rent">Rent</string>
+    <string name="sell">Sell</string>
+
+    <!-- Featured properties -->
+    <string name="featured_properties">Featured properties</string>
+    <string name="see_all">See all</string>
+    <string name="recently_added">Recently added</string>
+
+    <!-- Property details -->
+    <string name="verified">Verified</string>
+    <string name="save_property">Save property</string>
+
+    <!-- Bottom navigation -->
+    <string name="home">Home</string>
+    <string name="search">Search</string>
+    <string name="saved">Saved</string>
+    <string name="map">Map</string>
+
+    <!-- Search & Filter page -->
+    <string name="search_filter_title">Search &amp; filter</string>
+    <string name="reset">Reset</string>
+    <string name="location_pin_code">Location &amp; PIN code</string>
+    <string name="location_hint">Location</string>
+    <string name="pin_code_hint">PIN code</string>
+    <string name="budget">Budget</string>
+    <string name="min_budget_hint">Min ₹</string>
+    <string name="max_budget_hint">Max ₹</string>
+    <string name="property_type">Property type</string>
+    <string name="apartment">Apartment</string>
+    <string name="villa">Villa</string>
+    <string name="flat">Flat</string>
+    <string name="house">House</string>
+    <string name="bedrooms">Bedrooms</string>
+    <string name="bathrooms">Bathrooms</string>
+    <string name="amenities_title">Furnishing, parking &amp; amenities</string>
+    <string name="furnished">Furnished</string>
+    <string name="parking">Parking</string>
+    <string name="gym">Gym</string>
+    <string name="lift">Lift</string>
+    <string name="garden">Garden</string>
+    <string name="security">Security</string>
+    <string name="show_results">Show results</string>
+
+    <!-- Screen titles -->
+    <string name="homes_for_sale">Homes for sale</string>
+
+    <!-- Sorting options -->
+    <string name="relevance">Relevance</string>
+    <string name="price">Price</string>
+    <string name="newest">Newest</string>
+
+    <!-- Accessibility descriptions -->
+    <string name="back">Go back</string>
+    <string name="filter_properties">Filter properties</string>
+
+    // property details
+
+    <string name="property_image">Property image</string>
+    <string name="share">Share property</string>
+    <string name="favourite">Add to favourites</string>
+    <string name="owner_profile">Owner profile</string>
+    <string name="property_price">₹85,00,000</string>
+    <string name="bedroom_count">3</string>
+    <string name="bathroom_count">2</string>
+    <string name="area">1,250 sq ft</string>
+    <string name="property_title">3 BHK Apartment</string>
+    <string name="property_address">Flat 402, Sunrise Heights, Baner Road, Pune 411045</string>
+    <string name="property_description">Bright corner flat with a balcony, modular kitchen and covered parking. Close to schools and the main road.</string>
+    <string name="owner_name">Owner name</string>
+    <string name="verified_owner">Verified owner</string>
+    <string name="contact">Contact</string>
+    <string name="schedule_visit">Schedule visit</string>
+    <string name="photo_count">1/6 photos</string>
+    <string name="verified_badge">♡ Verified</string>
+    <string name="share_symbol">⇧</string>
+    <string name="favourite_symbol">♡</string>
+
+    \\ Saved activity
+
+    <string name="saved_homes_title">Saved homes</string>
+    <string name="compare_instruction">Select 2 or more homes to compare.</string>
+    <string name="select_property_1">Select Baner apartment</string>
+    <string name="select_property_2">Select Wakad flat</string>
+    <string name="select_property_3">Select Hinjewadi villa</string>
+    <string name="compare_shortlisted_homes">Compare shortlisted homes</string>
+
+
+    <string name="search_area">Search area</string>
+    <string name="schools">Schools</string>
+    <string name="hospitals">Hospitals</string>
+    <string name="transport">Transport</string>
+    <string name="map_location">Map location</string>
+    <string name="selected_location">Selected location</string>
+    <string name="view_location">View location</string>
+    <string name="directions">Directions</string>
+
+    \\ contact owner
+    <string name="contact_owner">Contact owner</string>
+    <string name="go_back">Go back</string>
+
+    <string name="verified_owner_replies_fast">Verified owner · Replies fast</string>
+    <string name="call">Call</string>
+    <string name="message">Message</string>
+    <string name="property_enquiry">Property enquiry</string>
+    <string name="three_bhk_apartment">3 BHK Apartment</string>
+    <string name="baner_pune">Baner, Pune</string>
+    <string name="availability_question">Hi, is this flat still available?</string>
+    <string name="owner_availability_reply">Yes, it is. Would you like to visit?</string>
+    <string name="enquiry_hint">Write your enquiry about this listing...</string>
+    <string name="send_enquiry">Send enquiry</string>
+    <string name="back_arrow">‹</string>
+    <string name="owner_icon">♙</string>
+    <string name="verified_owner_replies">Verified owner · Replies fast</string>
+    <string name="call_icon_text">☎ Call</string>
+    <string name="message_icon_text">▱ Message</string>
+    <string name="property_location">Baner, Pune</string>
+    <string name="sample_user_message">Hi, is this flat still available?</string>
+    <string name="sample_owner_reply">Yes, it is. Would you like to visit?</string>
+
+    //property lists
+    <string name="list_your_property">List your property</string>
+    <string name="upload_image">Upload image</string>
+    <string name="upload_property_images">Upload property images</string>
+    <string name="plot">Plot</string>
+    <string name="price_rupees">Price (₹)</string>
+    <string name="location">Location</string>
+    <string name="full_address">Full address</string>
+    <string name="beds">Beds</string>
+    <string name="baths">Baths</string>
+    <string name="submit_for_review">Submit for review</string>
+
+    \\profile
+    <string name="profile_title">My profile</string>
+    <string name="profile_avatar">Profile picture</string>
+    <string name="profile_user_name">Your name</string>
+    <string name="profile_contact">name@email.com · +91 00000 00000</string>
+    <string name="my_listed_properties">My listed properties</string>
+    <string name="scheduled_visits">Scheduled visits</string>
+    <string name="enquiries">Enquiries</string>
+    <string name="settings">Settings</string>
+    <string name="help_support">Help &amp; support</string>
+    <string name="log_out">Log out</string>
+    <string name="profile_arrow">›</string>
+    <string name="profile_logout_symbol">×</string>
+
+    \\Owner dashboard
+
+    <string name="owner_dashboard">Owner dashboard</string>
+    <string name="owner_hello">Hello, Owner</string>
+    <string name="listed_properties">Listed properties</string>
+    <string name="total_views">Total views</string>
+    <string name="upcoming_visits">Upcoming visits</string>
+    <string name="add_property">＋  Add property</string>
+    <string name="my_listings">☷  My listings</string>
+    <string name="upcoming_visits_title">Upcoming visits</string>
+    <string name="visit_date">Visit date</string>
+    <string name="visit_one_property">3 BHK Apartment, Baner</string>
+    <string name="visit_one_time">Tue 13 · 12:00 PM</string>
+    <string name="visit_two_property">2 BHK Flat, Wakad</string>
+    <string name="visit_two_time">Thu 15 · 4:00 PM</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="listings">Listings</string>
+    <string name="visits">Visits</string>
+
+    \\Add new property
+    <string name="one">1</string>
+    <string name="two">2</string>
+    <string name="three">3</string>
+    <string name="four_plus">4+</string>
+    <string name="three_plus">3+</string>
+    <string name="amenities">Amenities</string>
+    <string name="next_upload_photos">Next: upload photos</string>
+
+    \\Property photos
+    <string name="property_photos_title">Property photos</string>
+    <string name="exterior_interior">Exterior &amp; Interior</string>
+    <string name="property_photo_1">Property photo 1</string>
+    <string name="property_photo_2">Property photo 2</string>
+    <string name="property_photo_3">Property photo 3</string>
+    <string name="property_photo_4">Property photo 4</string>
+    <string name="property_photo_5">Property photo 5</string>
+    <string name="cover">Cover</string>
+    <string name="add_photo">Add photo</string>
+    <string name="plus_sign">+</string>
+    <string name="floor_plan">Floor plan</string>
+    <string name="upload_floor_plan">Upload floor plan</string>
+    <string name="cover_image_hint">Tap a photo to make it the cover image.</string>
+    <string name="preview">Preview</string>
+    <string name="publish">Publish</string>
+    <string name="cover_photo">Cover photo</string>
+    <string name="cover_photo_hint">Tap a photo to make it the cover image.</string>
+
+    \\Property buyer enquiries
+
+    <string name="buyer_enquiries_title">Buyer enquiries</string>
+    <string name="filter_all">All</string>
+    <string name="filter_buyers">Buyers</string>
+    <string name="filter_tenants">Tenants</string>
+    <string name="buyer_name">Buyer name</string>
+    <string name="tenant_name">Tenant name</string>
+    <string name="property_baner_short">3 BHK Apartment, Baner</string>
+    <string name="property_wakad_short">2 BHK Flat, Wakad</string>
+    <string name="property_hinjewadi_short">4 BHK Villa, Hinjewadi</string>
+    <string name="enquiry_question_price">Is the price negotiable?</string>
+    <string name="enquiry_question_tenant">Is it available from next month?</string>
+    <string name="enquiry_question_photos">Can I get more photos?</string>
+    <string name="reply">Reply</string>
+    <string name="buyer_enquiries">Buyer enquiries</string>
+    <string name="all">All</string>
+    <string name="buyers">Buyers</string>
+    <string name="tenants">Tenants</string>
+    <string name="property_baner">3 BHK Apartment, Baner</string>
+    <string name="property_wakad">2 BHK Flat, Wakad</string>
+    <string name="property_hinjewadi">4 BHK Villa, Hinjewadi</string>
+    <string name="enquiry_price">Is the price negotiable?</string>
+    <string name="enquiry_availability">Is it available from next month?</string>
+    <string name="enquiry_photos">Can I get more photos?</string>
+    <string name="person_icon">Person icon</string>
+
+    \\Property visits
+    <string name="property_visits">Property visits</string>
+    <string name="visit_requests">Requests</string>
+    <string name="visit_upcoming">Upcoming</string>
+    <string name="visit_completed">Completed</string>
+    <string name="visitor_name">Visitor name</string>
+    <string name="visit_baner_time">3 BHK, Baner · Tue 13 · 12:00 PM</string>
+    <string name="visit_wakad_time">2 BHK, Wakad · Thu 15 · 4:00 PM</string>
+    <string name="visit_hinjewadi_time">4 BHK Villa · Fri 16 · 10:00 AM</string>
+    <string name="calendar_icon">Calendar icon</string>
+    <string name="accept">Accept</string>
+    <string name="reject">Reject</string>
+    <string name="reschedule">Reschedule</string>
+
+    <string name="add_new_property">Add new property</string>
+    <string name="area_sqft">Area (sq ft)</string>
+</resources>

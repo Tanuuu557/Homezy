@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#171819"
+    android:paddingStart="18dp"
+    android:paddingEnd="18dp"
+    android:paddingTop="18dp"
+    android:paddingBottom="15dp">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/bg_filter_chip"
+            android:gravity="center"
+            android:text="‹"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp"
+            android:contentDescription="Go back"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="10dp"
+            android:text="@string/search_filter_title"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvReset"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:gravity="center"
+            android:paddingStart="8dp"
+            android:paddingEnd="2dp"
+            android:text="@string/reset"
+            android:textColor="#B49ADD"
+            android:textSize="12sp"
+            android:clickable="true"
+            android:focusable="true" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="12dp"
+        android:fillViewport="false"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Location and PIN code -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/location_pin_code"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="9dp"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_filter_input"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingStart="12dp">
+
+                    <TextView
+                        android:layout_width="22dp"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="♧"
+                        android:textColor="#B7B7C0"
+                        android:textSize="18sp" />
+
+                    <EditText
+                        android:id="@+id/etLocation"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@null"
+                        android:hint="@string/location_hint"
+                        android:paddingStart="7dp"
+                        android:paddingEnd="5dp"
+                        android:singleLine="true"
+                        android:inputType="text"
+                        android:textColor="#FFFFFF"
+                        android:textColorHint="#96969E"
+                        android:textSize="15sp" />
+                </LinearLayout>
+
+                <EditText
+                    android:id="@+id/etPinCode"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_filter_input"
+                    android:hint="@string/pin_code_hint"
+                    android:paddingStart="15dp"
+                    android:paddingEnd="8dp"
+                    android:singleLine="true"
+                    android:inputType="number"
+                    android:maxLength="6"
+                    android:textColor="#FFFFFF"
+                    android:textColorHint="#96969E"
+                    android:textSize="15sp" />
+            </LinearLayout>
+
+            <!-- Budget -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:text="@string/budget"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="9dp"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/etMinBudget"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_filter_input"
+                    android:hint="@string/min_budget_hint"
+                    android:paddingStart="15dp"
+                    android:singleLine="true"
+                    android:inputType="number"
+                    android:textColor="#FFFFFF"
+                    android:textColorHint="#96969E"
+                    android:textSize="15sp" />
+
+                <EditText
+                    android:id="@+id/etMaxBudget"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_filter_input"
+                    android:hint="@string/max_budget_hint"
+                    android:paddingStart="15dp"
+                    android:singleLine="true"
+                    android:inputType="number"
+                    android:textColor="#FFFFFF"
+                    android:textColorHint="#96969E"
+                    android:textSize="15sp" />
+            </LinearLayout>
+
+            <SeekBar
+                android:id="@+id/seekBudget"
+                android:layout_width="match_parent"
+                android:layout_height="24dp"
+                android:layout_marginStart="4dp"
+                android:layout_marginEnd="4dp"
+                android:max="100"
+                android:progress="65"
+                android:progressTint="#B49ADD"
+                android:progressBackgroundTint="#303338"
+                android:thumbTint="#B49ADD" />
+
+            <!-- Property type -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="7dp"
+                android:text="@string/property_type"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="38dp"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/chipApartment"
+                    style="@style/FilterChip"
+                    android:text="@string/apartment" />
+
+                <TextView
+                    android:id="@+id/chipVilla"
+                    style="@style/FilterChip"
+                    android:text="@string/villa" />
+
+                <TextView
+                    android:id="@+id/chipFlat"
+                    style="@style/FilterChipSelected"
+                    android:text="@string/flat" />
+
+                <TextView
+                    android:id="@+id/chipHouse"
+                    style="@style/FilterChip"
+                    android:text="@string/house" />
+            </LinearLayout>
+
+            <!-- Bedrooms -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/bedrooms"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="38dp"
+                android:layout_marginTop="7dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/chipBed1"
+                    style="@style/FilterChip"
+                    android:text="1" />
+
+                <TextView
+                    android:id="@+id/chipBed2"
+                    style="@style/FilterChipSelected"
+                    android:text="2" />
+
+                <TextView
+                    android:id="@+id/chipBed3"
+                    style="@style/FilterChip"
+                    android:text="3" />
+
+                <TextView
+                    android:id="@+id/chipBed4"
+                    style="@style/FilterChip"
+                    android:text="4+" />
+            </LinearLayout>
+
+            <!-- Bathrooms -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/bathrooms"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="38dp"
+                android:layout_marginTop="7dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/chipBath1"
+                    style="@style/FilterChip"
+                    android:text="1" />
+
+                <TextView
+                    android:id="@+id/chipBath2"
+                    style="@style/FilterChipSelected"
+                    android:text="2" />
+
+                <TextView
+                    android:id="@+id/chipBath3"
+                    style="@style/FilterChip"
+                    android:text="3+" />
+            </LinearLayout>
+
+            <!-- Furnishing and amenities -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:text="@string/amenities_title"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="38dp"
+                android:layout_marginTop="7dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/chipFurnished"
+                    style="@style/FilterChip"
+                    android:text="@string/furnished" />
+
+                <TextView
+                    android:id="@+id/chipParking"
+                    style="@style/FilterChipSelected"
+                    android:text="@string/parking" />
+
+                <TextView
+                    android:id="@+id/chipGym"
+                    style="@style/FilterChip"
+                    android:text="@string/gym" />
+
+                <TextView
+                    android:id="@+id/chipLift"
+                    style="@style/FilterChipSelected"
+                    android:text="@string/lift" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="38dp"
+                android:layout_marginTop="3dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/chipGarden"
+                    style="@style/FilterChip"
+                    android:text="@string/garden" />
+
+                <TextView
+                    android:id="@+id/chipSecurity"
+                    style="@style/FilterChip"
+                    android:text="@string/security" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom button -->
+    <Button
+        android:id="@+id/btnShowResults"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/bg_filter_button"
+        android:backgroundTint="@null"
+        android:minWidth="0dp"
+        android:minHeight="0dp"
+        android:stateListAnimator="@null"
+        android:text="@string/show_results"
+        android:textAllCaps="false"
+        android:textColor="#171819"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+</LinearLayout>
